@@ -1,0 +1,12 @@
+results/data-heavy-body.csv: 802/1605 OK, p50=24.0ms, p95=54ms, débit=122.3/s
+results/data-join-filter.csv: 294/414 OK, p50=98.5ms, p95=277ms, débit=32.2/s
+results/data-mixed.csv: 538/598 OK, p50=49.0ms, p95=261ms, débit=43.1/s
+results/data-read-heavy.csv: 138/138 OK, p50=176.0ms, p95=1386ms, débit=10.1/s
+results/jersey-heavy-body.csv: 971/1941 OK, p50=22.0ms, p95=59ms, débit=121.7/s
+results/jersey-join-filter.csv: 744/1059 OK, p50=34.0ms, p95=86ms, débit=92.1/s
+results/jersey-mixed.csv: 1583/1759 OK, p50=19.0ms, p95=53ms, débit=131.2/s
+results/jersey-read-heavy.csv: 1792/1792 OK, p50=23.0ms, p95=65ms, débit=114.1/s
+results/mvc-heavy-body.csv: 1425/2849 OK, p50=14.0ms, p95=38ms, débit=199.3/s
+results/mvc-join-filter.csv: 1698/1698 OK, p50=20.0ms, p95=53ms, débit=146.7/s
+results/mvc-mixed.csv: 1471/1630 OK, p50=23.0ms, p95=69ms, débit=119.6/s
+results/mvc-read-heavy.csv: 1875/1875 OK, p50=22.0ms, p95=66ms, débit=122.8/s

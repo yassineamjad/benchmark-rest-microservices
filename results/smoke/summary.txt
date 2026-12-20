@@ -1,0 +1,12 @@
+results/smoke/data-heavy-body.csv: 1186/1186 OK, p50=8.0ms, p95=20ms, débit=329.7/s
+results/smoke/data-join-filter.csv: 323/323 OK, p50=35.0ms, p95=78ms, débit=100.1/s
+results/smoke/data-mixed.csv: 487/487 OK, p50=20.0ms, p95=64ms, débit=140.5/s
+results/smoke/data-read-heavy.csv: 140/140 OK, p50=38.5ms, p95=199ms, débit=48.9/s
+results/smoke/jersey-heavy-body.csv: 73/73 OK, p50=48.0ms, p95=110ms, débit=52.3/s
+results/smoke/jersey-join-filter.csv: 4/4 OK, p50=248.5ms, p95=294ms, débit=13.6/s
+results/smoke/jersey-mixed.csv: 82/82 OK, p50=37.0ms, p95=108ms, débit=55.5/s
+results/smoke/jersey-read-heavy.csv: 4/4 OK, p50=2630.5ms, p95=2637ms, débit=1.5/s
+results/smoke/mvc-heavy-body.csv: 4/4 OK, p50=873.5ms, p95=1002ms, débit=4.0/s
+results/smoke/mvc-join-filter.csv: 4/4 OK, p50=651.5ms, p95=659ms, débit=6.1/s
+results/smoke/mvc-mixed.csv: 4/4 OK, p50=378.0ms, p95=400ms, débit=10.0/s
+results/smoke/mvc-read-heavy.csv: 4/4 OK, p50=387.5ms, p95=390ms, débit=10.2/s

@@ -1,0 +1,5 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797723254992,387,list,200,,Comparaison REST 1-2,text,true,,5499,200,4,4,http://127.0.0.1:18205/mvc-catalogue/items?page=0&size=50,383,0,96
+1797723254997,379,list,200,,Comparaison REST 1-4,text,true,,5499,200,4,4,http://127.0.0.1:18205/mvc-catalogue/items?page=0&size=50,377,0,89
+1797723254989,388,list,200,,Comparaison REST 1-3,text,true,,5499,200,4,4,http://127.0.0.1:18205/mvc-catalogue/items?page=0&size=50,387,0,99
+1797723254985,390,list,200,,Comparaison REST 1-1,text,true,,5499,200,4,4,http://127.0.0.1:18205/mvc-catalogue/items?page=0&size=50,388,0,103
