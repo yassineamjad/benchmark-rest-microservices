@@ -1,6 +1,6 @@
 # Étude de cas – Benchmark de performances des Web Services REST
 
-Ouvrez le lab 204. Le serveur [bank-rest](../bank-rest) expose également un catalogue identique de 1 440 articles dans 12 catégories avec Spring MVC, Jersey et Spring Data REST.
+Le serveur [bank-rest](https://github.com/yassineamjad/tp8) expose également un catalogue identique de 1 440 articles dans 12 catégories avec Spring MVC, Jersey et Spring Data REST.
 
 1. Démarrez le serveur, puis lancez `python3 prepare.py` pour les quatre plans JMeter et les identifiants de test.
 2. Exécutez chaque plan pour `mvc`, `jersey` et `data`, en redémarrant le serveur entre les scénarios destructifs afin de retrouver les mêmes données.
